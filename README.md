@@ -161,18 +161,5 @@ https://portfolio-sreelekshmi.vercel.app/
 ![](https://komarev.com/ghpvc/?username=sreelekshmisajuk&style=for-the-badge&color=0e75b6)
 ```
 
-### One recommendation
 
-The **LeetCode** badge currently points to the generic LeetCode homepage because I don't know your username. Replace:
 
-```text
-https://leetcode.com/
-```
-
-with your profile URL, for example:
-
-```text
-https://leetcode.com/u/YOUR_USERNAME/
-```
-
-Once you do that, the badge will link directly to your profile.
