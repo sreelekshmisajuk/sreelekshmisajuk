@@ -20,7 +20,7 @@ Experience integrating AI models into backend services and deploying AI applicat
 
 🔗 **Portfolio**
 
-https://portfolio-sreelekshmi.vercel.app/
+[https://portfolio-sreelekshmi.vercel.app/](https://sreelekshmisaju-portfolio.vercel.app/)
 
 ---
 
